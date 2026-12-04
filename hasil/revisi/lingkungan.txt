@@ -1,5 +1,0 @@
-Lingkungan simulasi (dicatat 2026-11-22 lewat PowerShell Get-CimInstance)
-Prosesor: 13th Gen Intel(R) Core(TM) i7-13650HX
-RAM terbaca sistem: 27,7 GB
-OS: Windows 11 (10.0.26200)
-Python 3.13.5, NumPy 2.4.5, Matplotlib 3.11.2
